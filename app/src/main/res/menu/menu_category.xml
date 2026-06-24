@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_seed_categories"
+        android:title="补齐默认类别" />
+    <item
+        android:id="@+id/menu_clear_form"
+        android:title="清空编辑区" />
+</menu>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_add_record"
+        android:title="新增账目" />
+    <item
+        android:id="@+id/menu_categories"
+        android:title="类别管理" />
+    <item
+        android:id="@+id/menu_logout"
+        android:title="退出登录" />
+</menu>
